@@ -1,0 +1,26 @@
+[
+  {
+    "success": true,
+    "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-67fCipObeaGv9U2ONOGh4XBy/user-1YWwuXcEl5aPgmqTqJmtMZZ3/img-6sQbPQ7ZFtl5TcsRp9rdOd5L.png?st=2025-08-25T11%3A22%3A48Z&se=2025-08-25T13%3A22%3A48Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=8b33a531-2df9-46a3-bc02-d4b1430a422c&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-25T12%3A22%3A48Z&ske=2025-08-26T12%3A22%3A48Z&sks=b&skv=2024-08-04&sig=cG/g5AAMObgcH1KAImPoLfjRbff1dDkIKGPH7VgrRt4%3D",
+    "prompt": "napravi mi sliku gde ce neka devojka da sedi u baru na plazi i pije dzek daniels",
+    "revisedPrompt": "Create an image of a Caucasian woman casually seated at a beach bar, gently holding a glass filled with a golden-brown liquor, presumably to be Jack Daniels. The scene should encapsulate a relaxed vacation atmosphere, with the beach bar overlooking a calm sea under a partially clouded sky. The bar itself should be of a tropical theme with elements like bamboo, palm leaves, and tiki torches. The woman should be dressed in suitable beachwear, enjoying her drink as she admires the view.",
+    "id": 1756124576701,
+    "timestamp": "8/25/2025, 2:22:56 PM"
+  },
+  {
+    "success": true,
+    "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-67fCipObeaGv9U2ONOGh4XBy/user-1YWwuXcEl5aPgmqTqJmtMZZ3/img-ny0v7Zlzbhfhy7EoAT6rEjeO.png?st=2025-08-25T11%3A24%3A50Z&se=2025-08-25T13%3A24%3A50Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=ed3ea2f9-5e38-44be-9a1b-7c1e65e4d54f&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-25T03%3A07%3A39Z&ske=2025-08-26T03%3A07%3A39Z&sks=b&skv=2024-08-04&sig=dUFa1oLwn0D0ySz3dms6BsZ8LbuMmmNQDC/Bvk5evAk%3D",
+    "prompt": "jedna devojka na plazi pije koktel, iza nje se vide dosta ljudi kao da je u kafic, i more isto iza nje, ukljuci malo mastu i neka bude realisticna",
+    "revisedPrompt": "A Caucasian girl is sipping a cocktail on the beach. Behind her, there is a crowd of people, of various genders and from different descents, enjoying their time as if they are in a beach cafe. Even further back, the blue ocean expands seamlessly, adding to the lively atmosphere. Let your imagination wander, but make sure the scene looks realistic.",
+    "id": 1756124698137,
+    "timestamp": "8/25/2025, 2:24:58 PM"
+  },
+  {
+    "success": true,
+    "imageUrl": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-67fCipObeaGv9U2ONOGh4XBy/user-1YWwuXcEl5aPgmqTqJmtMZZ3/img-H5BlSgnbouENXIbEsFcmp8yx.png?st=2025-08-25T15%3A00%3A39Z&se=2025-08-25T17%3A00%3A39Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=cc612491-d948-4d2e-9821-2683df3719f5&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-24T19%3A17%3A18Z&ske=2025-08-25T19%3A17%3A18Z&sks=b&skv=2024-08-04&sig=9JAVS7TdL%2B02zaGUYyczi5JJk1OuGvprGMTv0D3PMv0%3D",
+    "prompt": "slika covek kako lezi",
+    "revisedPrompt": "Image of a man lying down",
+    "id": 1756137647851,
+    "timestamp": "8/25/2025, 6:00:47 PM"
+  }
+]
